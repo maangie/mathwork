@@ -7,6 +7,7 @@ defaultTargets = ["Mathwork"]
 pp.unicode.fun = true # pretty-prints `fun a ↦ b`
 relaxedAutoImplicit = false
 weak.linter.mathlibStandardSet = true
+weak.linter.style.header = false # 著作権表示とファイル説明のチェックは Mathlib 本体向けなので止める
 maxSynthPendingDepth = 3
 
 [[require]]
